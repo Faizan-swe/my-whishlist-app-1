@@ -19,7 +19,7 @@ import { useLoaderData, Form, json } from "@remix-run/react";
 
 import db from "../db.server"
 
-// ...existing code...
+
 export async function loader() {
   let settings = await db.settings.findFirst();
   console.log('settings---->', settings);
@@ -27,7 +27,7 @@ export async function loader() {
     headers: { "Content-Type": "application/json" }
   });
 }
-// ...existing code...
+
 
 export async function action({ request }) {
  let settings = await request.formData();
