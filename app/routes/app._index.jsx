@@ -70,12 +70,12 @@ export default function Index() {
                   heading="Manage your wishlist products here"
                   action={{
                     content: 'Learn more',
-                    url: 'https://youtube.com/codeinspire',
+                    url: '#',
                     external: true,
                   }}
                   secondaryAction={{
-                    content: 'Watch videos',
-                    url: 'https://youtube.com/codeinspire',
+                    content: 'faizan-app',
+                    url: "https://faizan-app.com",
                     external: true,
                   }}
                   image="https://cdn.shopify.com/s/files/1/0262/4071/2726/files/emptystate-files.png"
@@ -97,8 +97,8 @@ export default function Index() {
                       <Text as="span" variant="bodyMd">
                         Course content
                       </Text>
-                      <Link url="https://youtube.com/codeinspire" target="_blank" removeUnderline>
-                        Codeinspire
+                      <Link url="#" target="_blank" removeUnderline>
+                        faizan-app
                       </Link>
                     </InlineStack>
                     <InlineStack align="space-between">

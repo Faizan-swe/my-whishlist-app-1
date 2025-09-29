@@ -77,5 +77,17 @@
     "minimatch": "9.0.5",
     "vite": "^6.2.2"
   },
-  "author": "muhammad.faizan_codu"
+  "author": "muhammad.faizan_codu",
+  "version": "1.0.0",
+  "description": "This is a template for building a [Shopify app](https://shopify.dev/docs/apps/getting-started) using the [Remix](https://remix.run) framework.",
+  "main": ".graphqlrc.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M-Faizan-Niaz/wishlist-app.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/M-Faizan-Niaz/wishlist-app/issues"
+  },
+  "homepage": "https://github.com/M-Faizan-Niaz/wishlist-app#readme"
 }

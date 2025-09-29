@@ -38,9 +38,12 @@ model Settings {
 }
 
 model Wishlist {
-  id         Int      @id @default(autoincrement())
-  customerId String?
-  productId  String?
-  shop       String?
-  createdAt  DateTime @default(now())
+  id           Int      @id @default(autoincrement())
+  customerId   String?
+  productId    String?
+  shop         String?
+  productTitle String?   // <-- optional
+  imageUrl     String?   // <-- optional
+  createdAt    DateTime @default(now())
 }
+
